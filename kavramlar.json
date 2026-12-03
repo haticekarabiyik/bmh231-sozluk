@@ -4,8 +4,8 @@
     "terim": "DNS",
     "ingilizce": "Domain Name System",
     "hafta": 3,
-    "tanim": "Alan adını sunucunun IP adresine çeviren sistemdir. Biz adı yazarız, bilgisayarlar ise numarayı kullanır.",
-    "ornek": "Tarayıcıya bozok.edu.tr yazınca önce DNS sorgusu yapılır. Telefondaki rehbere benzer: isme bakıp numarayı bulur."
+    "tanim": "Biz site adını yazarız, DNS bu adın hangi sunucuya ait olduğunu bulur.",
+    "ornek": "Telefon rehberinde isme bakıp numarayı bulmak gibi, DNS de site adına bakıp IP adresini bulur."
   },
   {
     "id": 2,
