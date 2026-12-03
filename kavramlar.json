@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adını sunucunun IP adresine çeviren sistemdir. Biz adı yazarız, bilgisayarlar ise numarayı kullanır.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazınca önce DNS sorgusu yapılır. Telefondaki rehbere benzer: isme bakıp numarayı bulur."
+  },
+  {
+    "id": 2,
+    "terim": "Durum kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun isteğimize verdiği cevabın sonucunu gösteren üç haneli sayıdır. 2 ile başlayan başarı, 4 ile başlayan bizim hatamız, 5 ile başlayan sunucu hatası demektir.",
+    "ornek": "Var olmayan bir sayfayı açınca 404 Not Found görürüz. Sayfa sorunsuz açılırsa kod 200 olur."
+  },
+  {
+    "id": 3,
+    "terim": "HTTPS",
+    "ingilizce": "HTTP Secure",
+    "hafta": 3,
+    "tanim": "HTTP'nin şifrelenmiş halidir. Tarayıcı ile sunucu arasındaki veriyi başkalarının okumasını engeller.",
+    "ornek": "Banka sitesine girerken adres https ile başlar. Şifremiz yolda kimse tarafından okunamaz, mühürlü zarf gibi gider."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Kodumuzun eski sürümlerini saklayan sürüm kontrol aracıdır. Bir şeyi bozarsak eski haline dönebiliriz.",
+    "ornek": "Ödevi bozarsam Git sayesinde dünkü çalışan haline geri dönebilirim. Oyunlardaki kayıt noktası gibidir."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Yaptığımız değişiklikleri bir mesajla Git'e kaydetmektir. Her commit projenin geçmişinde bir adım olarak durur.",
+    "ornek": "README dosyasını güncelleyince 'README güncellendi' mesajıyla commit yaptım. Defterde bir sayfayı tarih atıp kapatmak gibidir."
+  },
+  {
+    "id": 6,
+    "terim": "Dal",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Ana koddan ayrılıp yeni bir şey denemek için açılan ayrı çalışma yoludur. Sonra istersek ana koda birleştirilir.",
+    "ornek": "Sitenin rengini denemek için yeni bir dal açarım. Beğenmezsem ana kodum bozulmaz."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Etiketleri görünüşüne göre değil anlamına göre seçmektir. header, nav, main, footer gibi etiketler sayfanın hangi bölümünün ne işe yaradığını anlatır.",
+    "ornek": "Menüyü div yerine nav etiketine koyarım. Böylece arama motoru ve ekran okuyucu bunun menü olduğunu anlar."
+  },
+  {
+    "id": 8,
+    "terim": "Kutu modeli",
+    "ingilizce": "Box Model",
+    "hafta": 5,
+    "tanim": "CSS'te her öğenin bir kutu olduğunu söyleyen düşüncedir. Kutu içerik, padding, border ve margin katmanlarından oluşur.",
+    "ornek": "Bir tabloyu çerçeveye koymak gibidir. İçerik tablo, padding tabloyla çerçeve arasındaki boşluk, border çerçeve, margin duvardaki boşluktur."
+  },
+  {
+    "id": 9,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek bir sıra halinde yan yana ya da alt alta dizmeye ve hizalamaya yarayan CSS yerleşim yöntemidir.",
+    "ornek": "Menüdeki bağlantıları yan yana dizip sayfanın ortasına almak için display: flex yazarım."
+  },
+  {
+    "id": 10,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML'den oluşturduğu, sayfanın canlı nesne ağacıdır. JavaScript bu ağacı değiştirerek sayfayı değiştirir.",
+    "ornek": "JavaScript ile bir başlığın yazısını değiştirince sayfa yenilenmeden ekranda yeni yazı görünür."
+  },
+  {
+    "id": 11,
+    "terim": "Olay",
+    "ingilizce": "Event",
+    "hafta": 6,
+    "tanim": "Kullanıcının sayfada yaptığı tıklama, yazma, form gönderme gibi hareketlerdir. JavaScript bu hareketleri dinleyip bir iş yapabilir.",
+    "ornek": "Düğmeye addEventListener ile click olayı eklerim. Kullanıcı tıklayınca tema rengi değişir."
+  },
+  {
+    "id": 12,
+    "terim": "Fonksiyon",
+    "ingilizce": "Function",
+    "hafta": 6,
+    "tanim": "Bir işi yapan kod parçasına verilen isimdir. Bir kere yazılır, istediğimiz kadar çağırılır.",
+    "ornek": "Kare alan bir fonksiyon yazarsam her sayı için aynı kodu tekrar yazmam. Çamaşır makinesi gibi, her seferinde aynı programı çalıştırır."
+  },
+  {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Veriyi metin olarak taşımak için kullanılan basit bir yazım biçimidir. Anahtarlar ve metinler çift tırnak içinde yazılır.",
+    "ornek": "Kavramlar listemi kavramlar.json dosyasında saklıyorum. Site bu dosyayı okuyup kartları oluşturabilir."
+  },
+  {
+    "id": 14,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Bir işin sonucunu daha sonra vereceğine söz veren nesnedir. Sonuç başarılı ya da başarısız olabilir.",
+    "ornek": "Kafede sipariş verince sıra fişi alırım. Kahve hazır olunca çağrılırım, o sırada başka işimi yapabilirim."
+  },
+  {
+    "id": 15,
+    "terim": "fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript ile sunucudan veri istememizi sağlayan komuttur. Gelen cevap genellikle JSON olarak okunur.",
+    "ornek": "fetch ile kavramlar.json dosyasını çekerim. Gelen cevabı await response.json() ile okurum."
+  },
+  {
+    "id": 16,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Kendi görünümü ve davranışı olan, tekrar tekrar kullanılabilen arayüz parçasıdır. Sayfa küçük bileşenlerin birleşmesiyle kurulur.",
+    "ornek": "Her kavram kartını aynı bileşenle yaparım. LEGO parçası gibi, aynı parçadan istediğim kadar kullanırım."
+  },
+  {
+    "id": 17,
+    "terim": "Durum",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "Uygulamanın o andaki bilgisidir. Bilgi değişince ekran da ona göre değişir.",
+    "ornek": "Arama kutusuna ne yazıldığı ve hangi hafta düğmesinin seçili olduğu sayfanın durumudur."
+  },
+  {
+    "id": 18,
+    "terim": "Framework",
+    "ingilizce": "Frontend Framework",
+    "hafta": 9,
+    "tanim": "Arayüzü bileşenlerle kurmayı kolaylaştıran ve veri değişince ekranı otomatik güncelleyen JavaScript aracıdır. React, Vue ve Angular örnekleridir.",
+    "ornek": "Düz JavaScript'te beğeni sayısı artınca düğmeyi elle güncellerim. Framework'te sadece sayıyı değiştiririm, ekranı kendisi yeniler."
+  }
+]
