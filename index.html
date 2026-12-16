@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMH231 Kavram Sözlüğü - Hatice Karabıyık</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="ust-bant">
+    <h1>BMH231 Kavram Sözlüğü</h1>
+    <p>Web Programlama dersinde öğrendiğim kavramları kendi cümlelerimle anlattığım sözlük.</p>
+    <p class="yazar">Hazırlayan: Hatice Karabıyık</p>
+  </header>
+
+  <div class="arac-cubugu">
+    <div class="arama">
+      <label for="arama">Kavram ara</label>
+      <input id="arama" name="arama" type="search" placeholder="Örn. DNS">
+    </div>
+    <div class="hafta-dugmeleri" role="group" aria-label="Haftaya göre süz">
+      <button type="button">Tümü</button>
+      <button type="button">Hafta 3</button>
+      <button type="button">Hafta 4</button>
+      <button type="button">Hafta 5</button>
+      <button type="button">Hafta 6</button>
+      <button type="button">Hafta 7</button>
+      <button type="button">Hafta 8</button>
+      <button type="button">Hafta 9</button>
+      <button type="button">Hafta 10</button>
+      <button type="button">Hafta 11</button>
+    </div>
+  </div>
+
+  <main>
+    <h2 class="gizli">Kavramlar</h2>
+    <div class="kartlar">
+
+      <article class="kart">
+        <h3>DNS <span class="ingilizce">Domain Name System</span></h3>
+        <p class="etiket">Hafta 3</p>
+        <p>Biz site adını yazarız, DNS bu adın hangi sunucuya ait olduğunu bulur.</p>
+        <p class="ornek"><strong>Örnek:</strong> Telefon rehberinde isme bakıp numarayı bulmak gibi, DNS de site adına bakıp IP adresini bulur.</p>
+      </article>
+
+      <article class="kart">
+        <h3>Commit <span class="ingilizce">Commit</span></h3>
+        <p class="etiket">Hafta 4</p>
+        <p>Yaptığımız değişiklikleri bir mesajla Git'e kaydetmektir. Her commit projenin geçmişinde bir adım olarak durur.</p>
+        <p class="ornek"><strong>Örnek:</strong> README dosyasını güncelleyince 'README güncellendi' mesajıyla commit yaptım. Defterde bir sayfayı tarih atıp kapatmak gibidir.</p>
+      </article>
+
+      <article class="kart">
+        <h3>Semantik HTML <span class="ingilizce">Semantic HTML</span></h3>
+        <p class="etiket">Hafta 5</p>
+        <p>Etiketleri görünüşüne göre değil anlamına göre seçmektir. header, nav, main, footer gibi etiketler sayfanın hangi bölümünün ne işe yaradığını anlatır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Menüyü div yerine nav etiketine koyarım. Böylece arama motoru ve ekran okuyucu bunun menü olduğunu anlar.</p>
+      </article>
+
+      <article class="kart">
+        <h3>Flexbox <span class="ingilizce">Flexible Box Layout</span></h3>
+        <p class="etiket">Hafta 5</p>
+        <p>Öğeleri tek bir sıra halinde yan yana ya da alt alta dizmeye ve hizalamaya yarayan CSS yerleşim yöntemidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Menüdeki bağlantıları yan yana dizip sayfanın ortasına almak için display: flex yazarım.</p>
+      </article>
+
+      <article class="kart">
+        <h3>JSON <span class="ingilizce">JavaScript Object Notation</span></h3>
+        <p class="etiket">Hafta 7</p>
+        <p>Veriyi metin olarak taşımak için kullanılan basit bir yazım biçimidir. Anahtarlar ve metinler çift tırnak içinde yazılır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Kavramlar listemi kavramlar.json dosyasında saklıyorum. Site bu dosyayı okuyup kartları oluşturabilir.</p>
+      </article>
+
+      <article class="kart">
+        <h3>CSR <span class="ingilizce">Client-Side Rendering</span></h3>
+        <p class="etiket">Hafta 10</p>
+        <p>Sunucunun neredeyse boş bir HTML ve JavaScript paketi gönderip tarayıcının JavaScript'i indirerek, çalıştırarak, gerekirse veri çekerek HTML'i kendisinin üretmesidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Giriş yapılarak kullanılan ve arama motorunda görünmesi gerekmeyen yönetim panelleri, e-posta istemcisi veya BOYSİS'in not giriş ekranı CSR yapısına uygundur.</p>
+      </article>
+
+      <article class="kart">
+        <h3>Backend <span class="ingilizce">Backend</span></h3>
+        <p class="etiket">Hafta 11</p>
+        <p>Kullanıcının görmediği sunucu tarafıdır; gelen isteği karşılar, yetki ve veri kontrolü yapar, iş kurallarını işletir, veritabanıyla haberleşir ve HTML ya da JSON döner.</p>
+        <p class="ornek"><strong>Örnek:</strong> BOYSİS'te hoca not girince sunucu yetkiyi ve notun 0-100 arasında olduğunu kontrol eder, veritabanına kaydeder ve Kaydedildi cevabı gönderir.</p>
+      </article>
+
+      <article class="kart">
+        <h3>Node.js <span class="ingilizce">Node.js</span></h3>
+        <p class="etiket">Hafta 11</p>
+        <p>JavaScript'i tarayıcı dışında çalıştıran ortamdır; tek başına bir framework değildir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Express veya Next.js API rotaları Node.js üzerinde çalışır; tek dil bilen bir ekip hem arayüzde hem sunucuda JavaScript kullanarak uygulama geliştirebilir.</p>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="alt-bant">
+    <p>BMH231 Web Programlama &middot; 16008125081 &middot; 2026</p>
+  </footer>
+</body>
+</html>
