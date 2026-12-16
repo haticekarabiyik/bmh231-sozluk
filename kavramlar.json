@@ -12,7 +12,7 @@
     "terim": "Durum kodu",
     "ingilizce": "HTTP Status Code",
     "hafta": 3,
-    "tanim": "Sunucunun isteğimize verdiği cevabın sonucunu gösteren üç haneli sayıdır. 2 ile başlayan başarı, 4 ile başlayan bizim hatamız, 5 ile başlayan sunucu hatası demektir.",
+    "tanim": "Sunucunun isteğimize verdiği cevabın sonucunu gösteren üç haneli sayıdır. ",
     "ornek": "Var olmayan bir sayfayı açınca 404 Not Found görürüz. Sayfa sorunsuz açılırsa kod 200 olur."
   },
   {
@@ -28,7 +28,7 @@
     "terim": "Git",
     "ingilizce": "Git",
     "hafta": 4,
-    "tanim": "Kodumuzun eski sürümlerini saklayan sürüm kontrol aracıdır. Bir şeyi bozarsak eski haline dönebiliriz.",
+    "tanim": "Kodumuzun eski sürümlerini saklayan sürüm kontrol aracıdır.",
     "ornek": "Ödevi bozarsam Git sayesinde dünkü çalışan haline geri dönebilirim. Oyunlardaki kayıt noktası gibidir."
   },
   {
@@ -44,7 +44,7 @@
     "terim": "Dal",
     "ingilizce": "Branch",
     "hafta": 4,
-    "tanim": "Ana koddan ayrılıp yeni bir şey denemek için açılan ayrı çalışma yoludur. Sonra istersek ana koda birleştirilir.",
+    "tanim": "Ana koddan ayrılıp yeni bir şey denemek için açılan ayrı çalışma yoludur. ",
     "ornek": "Sitenin rengini denemek için yeni bir dal açarım. Beğenmezsem ana kodum bozulmaz."
   },
   {
@@ -84,7 +84,7 @@
     "terim": "Olay",
     "ingilizce": "Event",
     "hafta": 6,
-    "tanim": "Kullanıcının sayfada yaptığı tıklama, yazma, form gönderme gibi hareketlerdir. JavaScript bu hareketleri dinleyip bir iş yapabilir.",
+    "tanim": "Kullanıcının sayfada yaptığı tıklama, yazma, form gönderme gibi hareketlerdir. ",
     "ornek": "Düğmeye addEventListener ile click olayı eklerim. Kullanıcı tıklayınca tema rengi değişir."
   },
   {
@@ -108,7 +108,7 @@
     "terim": "Promise",
     "ingilizce": "Promise",
     "hafta": 7,
-    "tanim": "Bir işin sonucunu daha sonra vereceğine söz veren nesnedir. Sonuç başarılı ya da başarısız olabilir.",
+    "tanim": "Bir işin sonucunu daha sonra vereceğine söz veren nesnedir.",
     "ornek": "Kafede sipariş verince sıra fişi alırım. Kahve hazır olunca çağrılırım, o sırada başka işimi yapabilirim."
   },
   {
@@ -124,7 +124,7 @@
     "terim": "Bileşen",
     "ingilizce": "Component",
     "hafta": 9,
-    "tanim": "Kendi görünümü ve davranışı olan, tekrar tekrar kullanılabilen arayüz parçasıdır. Sayfa küçük bileşenlerin birleşmesiyle kurulur.",
+    "tanim": "Kendi görünümü ve davranışı olan, tekrar tekrar kullanılabilen arayüz parçasıdır. ",
     "ornek": "Her kavram kartını aynı bileşenle yaparım. LEGO parçası gibi, aynı parçadan istediğim kadar kullanırım."
   },
   {
@@ -140,7 +140,63 @@
     "terim": "Framework",
     "ingilizce": "Frontend Framework",
     "hafta": 9,
-    "tanim": "Arayüzü bileşenlerle kurmayı kolaylaştıran ve veri değişince ekranı otomatik güncelleyen JavaScript aracıdır. React, Vue ve Angular örnekleridir.",
+    "tanim": "Arayüzü bileşenlerle kurmayı kolaylaştıran ve veri değişince ekranı otomatik güncelleyen JavaScript aracıdır.",
     "ornek": "Düz JavaScript'te beğeni sayısı artınca düğmeyi elle güncellerim. Framework'te sadece sayıyı değiştiririm, ekranı kendisi yeniler."
+  },
+  {
+    "id": 19,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sunucunun neredeyse boş bir HTML ve JavaScript paketi gönderip tarayıcının JavaScript'i indirerek, çalıştırarak, gerekirse veri çekerek HTML'i kendisinin üretmesidir. ",
+    "ornek": "Giriş yapılarak kullanılan ve arama motorunda görünmesi gerekmeyen yönetim panelleri, e-posta istemcisi veya BOYSİS'in not giriş ekranı CSR yapısına uygundur."
+  },
+  {
+    "id": 20,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "HTML sayfalarının kullanıcı istemeden önce, proje derlenirken (build) bir kez üretilmesidir. ",
+    "ornek": "İçeriği seyrek değişen bloglar, belgeler, ders ve tanıtım sayfaları derleme sırasında bir kez üretilip doğrudan sunulabilir."
+  },
+  {
+    "id": 21,
+    "terim": "Hydration",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Hazır veya sunucuda üretilmiş HTML sayfanın, tarayıcıda JavaScript yüklendikten sonra çalışır ve etkileşimli hale gelmesidir. ",
+    "ornek": "Sayfa açıldığında vitrindeki manken gibi görünen butonlar. "
+  },
+  {
+    "id": 22,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Kullanıcının görmediği sunucu tarafıdır; gelen isteği karşılar, yetki ve veri kontrolü yapar, iş kurallarını işletir, veritabanıyla haberleşir ve HTML ya da JSON döner.",
+    "ornek": "BOYSİS'te hoca not girince sunucu yetkiyi ve notun 0-100 arasında olduğunu kontrol eder, veritabanına kaydeder ve Kaydedildi cevabı gönderir."
+  },
+  {
+    "id": 23,
+    "terim": "MVC",
+    "ingilizce": "Model-View-Controller",
+    "hafta": 11,
+    "tanim": "Backend kodunu üç ayrı göreve bölen mimari desendir. ",
+    "ornek": "Model üzerinden kavram verisini alır ve View ile kullanıcıya sunar."
+  },
+  {
+    "id": 24,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "JavaScript'i tarayıcı dışında çalıştıran ortamdır; tek başına bir framework değildir.",
+    "ornek": "Express veya Next.js API rotaları Node.js üzerinde çalışır; tek dil bilen bir ekip hem arayüzde hem sunucuda JavaScript kullanarak uygulama geliştirebilir."
+  },
+  {
+    "id": 25,
+    "terim": "ASP.NET Core",
+    "ingilizce": "ASP.NET Core",
+    "hafta": 11,
+    "tanim": "C# diliyle yazılan, Microsoft'un geliştirdiği, açık kaynaklı ve Windows, Linux ile macOS'ta çalışan kapsamlı bir backend framework'üdür. ",
+    "ornek": " bozok.edu.tr incelenirken sunucu yanıtlarında ASP.NET ve IIS izleri, kaynakta ise hazır gelen duyuru başlıkları görülerek sunucuda üretilen (SSR) sayfalar gözlemlenmiştir."
   }
 ]
