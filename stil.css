@@ -159,3 +159,10 @@ main {
     width: 100%;
   }
 }
+
+/* 7. Klavye ile gezerken odak çerçevesi (erişilebilirlik) */
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--ana-renk);
+  outline-offset: 2px;
+}
