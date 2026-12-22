@@ -7,6 +7,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E%F0%9F%93%96%3C/text%3E%3C/svg%3E">
   <title>BMH231 Kavram Sözlüğü - Hatice Karabıyık</title>
   <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
 </head>
 <body>
   <header class="ust-bant">
@@ -36,64 +37,8 @@
 
   <main>
     <h2 class="gizli">Kavramlar</h2>
+    <p id="durum"></p>
     <div class="kartlar">
-
-      <article class="kart">
-        <h3>DNS <span class="ingilizce">Domain Name System</span></h3>
-        <p class="etiket">Hafta 3</p>
-        <p>Biz site adını yazarız, DNS bu adın hangi sunucuya ait olduğunu bulur.</p>
-        <p class="ornek"><strong>Örnek:</strong> Telefon rehberinde isme bakıp numarayı bulmak gibi, DNS de site adına bakıp IP adresini bulur.</p>
-      </article>
-
-      <article class="kart">
-        <h3>Commit <span class="ingilizce">Commit</span></h3>
-        <p class="etiket">Hafta 4</p>
-        <p>Yaptığımız değişiklikleri bir mesajla Git'e kaydetmektir. Her commit projenin geçmişinde bir adım olarak durur.</p>
-        <p class="ornek"><strong>Örnek:</strong> README dosyasını güncelleyince 'README güncellendi' mesajıyla commit yaptım. Defterde bir sayfayı tarih atıp kapatmak gibidir.</p>
-      </article>
-
-      <article class="kart">
-        <h3>Semantik HTML <span class="ingilizce">Semantic HTML</span></h3>
-        <p class="etiket">Hafta 5</p>
-        <p>Etiketleri görünüşüne göre değil anlamına göre seçmektir. header, nav, main, footer gibi etiketler sayfanın hangi bölümünün ne işe yaradığını anlatır.</p>
-        <p class="ornek"><strong>Örnek:</strong> Menüyü div yerine nav etiketine koyarım. Böylece arama motoru ve ekran okuyucu bunun menü olduğunu anlar.</p>
-      </article>
-
-      <article class="kart">
-        <h3>Flexbox <span class="ingilizce">Flexible Box Layout</span></h3>
-        <p class="etiket">Hafta 5</p>
-        <p>Öğeleri tek bir sıra halinde yan yana ya da alt alta dizmeye ve hizalamaya yarayan CSS yerleşim yöntemidir.</p>
-        <p class="ornek"><strong>Örnek:</strong> Menüdeki bağlantıları yan yana dizip sayfanın ortasına almak için display: flex yazarım.</p>
-      </article>
-
-      <article class="kart">
-        <h3>JSON <span class="ingilizce">JavaScript Object Notation</span></h3>
-        <p class="etiket">Hafta 7</p>
-        <p>Veriyi metin olarak taşımak için kullanılan basit bir yazım biçimidir. Anahtarlar ve metinler çift tırnak içinde yazılır.</p>
-        <p class="ornek"><strong>Örnek:</strong> Kavramlar listemi kavramlar.json dosyasında saklıyorum. Site bu dosyayı okuyup kartları oluşturabilir.</p>
-      </article>
-
-      <article class="kart">
-        <h3>CSR <span class="ingilizce">Client-Side Rendering</span></h3>
-        <p class="etiket">Hafta 10</p>
-        <p>Sunucunun neredeyse boş bir HTML ve JavaScript paketi gönderip tarayıcının JavaScript'i indirerek, çalıştırarak, gerekirse veri çekerek HTML'i kendisinin üretmesidir.</p>
-        <p class="ornek"><strong>Örnek:</strong> Giriş yapılarak kullanılan ve arama motorunda görünmesi gerekmeyen yönetim panelleri, e-posta istemcisi veya BOYSİS'in not giriş ekranı CSR yapısına uygundur.</p>
-      </article>
-
-      <article class="kart">
-        <h3>Backend <span class="ingilizce">Backend</span></h3>
-        <p class="etiket">Hafta 11</p>
-        <p>Kullanıcının görmediği sunucu tarafıdır; gelen isteği karşılar, yetki ve veri kontrolü yapar, iş kurallarını işletir, veritabanıyla haberleşir ve HTML ya da JSON döner.</p>
-        <p class="ornek"><strong>Örnek:</strong> BOYSİS'te hoca not girince sunucu yetkiyi ve notun 0-100 arasında olduğunu kontrol eder, veritabanına kaydeder ve Kaydedildi cevabı gönderir.</p>
-      </article>
-
-      <article class="kart">
-        <h3>Node.js <span class="ingilizce">Node.js</span></h3>
-        <p class="etiket">Hafta 11</p>
-        <p>JavaScript'i tarayıcı dışında çalıştıran ortamdır; tek başına bir framework değildir.</p>
-        <p class="ornek"><strong>Örnek:</strong> Express veya Next.js API rotaları Node.js üzerinde çalışır; tek dil bilen bir ekip hem arayüzde hem sunucuda JavaScript kullanarak uygulama geliştirebilir.</p>
-      </article>
-
     </div>
   </main>
 
