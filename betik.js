@@ -20,6 +20,13 @@ async function kavramlariYukle() {
 function kartlariCiz(liste) {
   kartAlani.replaceChildren();
 
+
+    if (liste.length === 0) {
+    durum.textContent = "Aramanıza uygun kavram yok.";
+  } else {
+    durum.textContent = liste.length + " kavram gösteriliyor";
+  }
+
   for (const kavram of liste) {
     const kart = document.createElement("article");
     kart.className = "kart";
@@ -47,5 +54,16 @@ function kartlariCiz(liste) {
     kartAlani.append(kart);
   }
 }
+const aramaKutusu = document.querySelector("#arama");
 
+aramaKutusu.addEventListener("input", () => {
+  const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
+
+  const sonuc = kavramlar.filter((k) =>
+    k.terim.toLocaleLowerCase("tr").includes(aranan) ||
+    k.tanim.toLocaleLowerCase("tr").includes(aranan)
+  );
+
+  kartlariCiz(sonuc);
+});
 kavramlariYukle();
