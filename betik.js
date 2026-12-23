@@ -54,16 +54,34 @@ function kartlariCiz(liste) {
     kartAlani.append(kart);
   }
 }
-const aramaKutusu = document.querySelector("#arama");
 
-aramaKutusu.addEventListener("input", () => {
+
+const aramaKutusu = document.querySelector("#arama");
+const dugmeler = document.querySelectorAll(".hafta-dugmeleri button");
+let seciliHafta = "Tümü";
+
+function suz() {
   const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
 
-  const sonuc = kavramlar.filter((k) =>
-    k.terim.toLocaleLowerCase("tr").includes(aranan) ||
-    k.tanim.toLocaleLowerCase("tr").includes(aranan)
-  );
+  const sonuc = kavramlar.filter((k) => {
+    const haftaUyuyor = seciliHafta === "Tümü" || "Hafta " + k.hafta === seciliHafta;
+    const aramaUyuyor = k.terim.toLocaleLowerCase("tr").includes(aranan) ||
+      k.tanim.toLocaleLowerCase("tr").includes(aranan);
+    return haftaUyuyor && aramaUyuyor;
+  });
 
   kartlariCiz(sonuc);
-});
+}
+
+aramaKutusu.addEventListener("input", suz);
+
+for (const dugme of dugmeler) {
+  dugme.addEventListener("click", () => {
+    seciliHafta = dugme.textContent;
+        for (const d of dugmeler) d.classList.remove("secili");
+    dugme.classList.add("secili");
+    suz();
+  });
+}
+
 kavramlariYukle();

@@ -81,6 +81,10 @@ body {
   background: var(--ana-renk);
 }
 
+.hafta-dugmeleri button.secili {
+  background: var(--ana-renk);
+}
+
 /* 4. Ana içerik ve kart ızgarası: Grid */
 main {
   max-width: 960px;
