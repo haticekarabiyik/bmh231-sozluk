@@ -198,5 +198,47 @@
     "hafta": 11,
     "tanim": "C# diliyle yazılan, Microsoft'un geliştirdiği, açık kaynaklı ve Windows, Linux ile macOS'ta çalışan kapsamlı bir backend framework'üdür. ",
     "ornek": " bozok.edu.tr incelenirken sunucu yanıtlarında ASP.NET ve IIS izleri, kaynakta ise hazır gelen duyuru başlıkları görülerek sunucuda üretilen (SSR) sayfalar gözlemlenmiştir."
+  },
+  {
+  "id": 26,
+  "terim": "Veritabanı",
+  "ingilizce": "Database",
+  "hafta": 12,
+  "tanim": "Bilgilerimizi düzenli bir şekilde sakladığımız yerdir.",
+  "ornek": "Bir sitede kullanıcı bilgilerinin saklanması."
+},
+{
+  "id": 27,
+  "terim": "SQL",
+  "ingilizce": "Structured Query Language",
+  "hafta": 12,
+  "tanim": "Veritabanında bilgi eklemek, silmek ve aramak için kullanılan dildir.",
+  "ornek": "Bir sitedeki kullanıcıları listelemek."
+},
+{
+  "id": 28,
+  "terim": "Birincil Anahtar",
+  "ingilizce": "Primary Key",
+  "hafta": 12,
+  "tanim": "Tablodaki her satırı diğerlerinden ayıran özel bir alandır.",
+  "ornek": "Her öğrenciye farklı bir numara verilmesi."
+},
+{
+  "id": 29,
+  "terim": "ORM",
+  "ingilizce": "Object-Relational Mapping",
+  "hafta": 12,
+  "tanim": "Veritabanındaki işlemleri kod yazarak daha kolay yapmamızı sağlayan yapıdır.",
+  "ornek": "Bir kullanıcının bilgilerini kod üzerinden güncellemek."
+},
+  
+  {
+    "id": 30,
+    "terim": "Yabancı Anahtar",
+    "ingilizce": "Foreign Key",
+    "hafta": 12,
+    "tanim": "İki tablo arasında bağlantı kurmamızı sağlayan alandır.",
+    "ornek": "Öğrenci tablosundaki bölüm numarasının bölüm tablosuyla eşleşmesi."
   }
+
 ]
