@@ -170,3 +170,46 @@ input:focus-visible {
   outline: 3px solid var(--ana-renk);
   outline-offset: 2px;
 }
+
+/* 8. Koyu tema */
+body.koyu {
+  background: #1c1a17;
+  color: #eee;
+}
+
+.koyu .kart {
+  background: #2a2723;
+  border-color: #4a443c;
+  border-top-color: var(--vurgu);
+}
+
+/* yazilar koyu zeminde de okunsun */
+.koyu .kart h3 { color: #e8c9a8; }
+.koyu .ingilizce { color: #c9b7a6; }
+
+.koyu .arama input {
+  background: #2a2723;
+  color: #eee;
+}
+
+/* secili hafta */
+.koyu .hafta-dugmeleri button.secili {
+  background: #e8c9a8;
+  color: #222;
+}
+
+.koyu button:focus-visible,
+.koyu input:focus-visible {
+  outline-color: #e8c9a8;
+}
+
+#tema-dugmesi {
+  margin-top: 0.75rem;
+  padding: 0.4rem 1rem;
+  border: 1px solid white;
+  border-radius: 4px;
+  background: transparent;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}

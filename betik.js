@@ -83,5 +83,10 @@ for (const dugme of dugmeler) {
     suz();
   });
 }
-
+// tema dugmesi (ek ozellik)
+const temaDugmesi = document.querySelector("#tema-dugmesi");
+temaDugmesi.addEventListener("click", () => {
+  const koyuMu = document.body.classList.toggle("koyu");
+  temaDugmesi.textContent = koyuMu ? "Açık tema" : "Koyu tema";
+});
 kavramlariYukle();
