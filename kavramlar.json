@@ -63,14 +63,15 @@
     "tanim": "CSS'te her öğenin bir kutu olduğunu söyleyen düşüncedir. Kutu içerik, padding, border ve margin katmanlarından oluşur.",
     "ornek": "Bir tabloyu çerçeveye koymak gibidir. İçerik tablo, padding tabloyla çerçeve arasındaki boşluk, border çerçeve, margin duvardaki boşluktur."
   },
-  {
-    "id": 9,
-    "terim": "Flexbox",
-    "ingilizce": "Flexible Box Layout",
-    "hafta": 5,
-    "tanim": "Öğeleri tek bir sıra halinde yan yana ya da alt alta dizmeye ve hizalamaya yarayan CSS yerleşim yöntemidir.",
-    "ornek": "Menüdeki bağlantıları yan yana dizip sayfanın ortasına almak için display: flex yazarım."
-  },
+  
+   {
+  "id": 9,
+  "terim": "Flexbox",
+  "ingilizce": "Flexible Box Layout",
+  "hafta": 5,
+  "tanim": "Öğeleri yatay ya da dikey tek bir yönde dizip hizalamaya yarayan CSS yerleşim yöntemidir.",
+  "ornek": "Menüdeki bağlantıları yan yana dizip ortalamak için menüye display: flex ve justify-content: center yazarım."
+},
   {
     "id": 10,
     "terim": "DOM",
@@ -85,14 +86,14 @@
     "ingilizce": "Event",
     "hafta": 6,
     "tanim": "Kullanıcının sayfada yaptığı tıklama, yazma, form gönderme gibi hareketlerdir. ",
-    "ornek": "Düğmeye addEventListener ile click olayı eklerim. Kullanıcı tıklayınca tema rengi değişir."
+    "ornek": "Düğmeye addEventListener ile bir olay dinleyicisi eklerim. Kullanıcı tıklayınca tema rengi değişir."
   },
   {
     "id": 12,
     "terim": "Fonksiyon",
     "ingilizce": "Function",
     "hafta": 6,
-    "tanim": "Bir işi yapan kod parçasına verilen isimdir. Bir kere yazılır, istediğimiz kadar çağırılır.",
+    "tanim": "Bir işi yapan kod parçasına verilen isimdir. Bir kere yazılır, istediğimiz kadar çağrılır.",
     "ornek": "Kare alan bir fonksiyon yazarsam her sayı için aynı kodu tekrar yazmam. Çamaşır makinesi gibi, her seferinde aynı programı çalıştırır."
   },
   {
@@ -116,7 +117,7 @@
     "terim": "fetch",
     "ingilizce": "Fetch API",
     "hafta": 7,
-    "tanim": "JavaScript ile sunucudan veri istememizi sağlayan komuttur. Gelen cevap genellikle JSON olarak okunur.",
+    "tanim": "JavaScript ile sunucudan veri istememizi sağlayan fonksiyondur. Gelen cevap genellikle JSON olarak okunur.",
     "ornek": "fetch ile kavramlar.json dosyasını çekerim. Gelen cevabı await response.json() ile okurum."
   },
   {
@@ -165,7 +166,7 @@
     "ingilizce": "Hydration",
     "hafta": 10,
     "tanim": "Hazır veya sunucuda üretilmiş HTML sayfanın, tarayıcıda JavaScript yüklendikten sonra çalışır ve etkileşimli hale gelmesidir. ",
-    "ornek": "Sayfa açıldığında vitrindeki manken gibi görünen butonlar. "
+    "ornek": "Sayfadaki butonlar önce vitrindeki manken gibi sadece görünür, JavaScript yüklenince tıklanabilir hale gelir."
   },
   {
     "id": 22,
@@ -181,7 +182,7 @@
     "ingilizce": "Model-View-Controller",
     "hafta": 11,
     "tanim": "Backend kodunu üç ayrı göreve bölen mimari desendir. ",
-    "ornek": "Model üzerinden kavram verisini alır ve View ile kullanıcıya sunar."
+    "ornek": "Controller isteği alır, Model'den kavram verisini çeker ve View ile kullanıcıya gösterir."
   },
   {
     "id": 24,
@@ -192,13 +193,13 @@
     "ornek": "Express veya Next.js API rotaları Node.js üzerinde çalışır; tek dil bilen bir ekip hem arayüzde hem sunucuda JavaScript kullanarak uygulama geliştirebilir."
   },
   {
-    "id": 25,
-    "terim": "ASP.NET Core",
-    "ingilizce": "ASP.NET Core",
-    "hafta": 11,
-    "tanim": "C# diliyle yazılan, Microsoft'un geliştirdiği, açık kaynaklı ve Windows, Linux ile macOS'ta çalışan kapsamlı bir backend framework'üdür. ",
-    "ornek": " bozok.edu.tr incelenirken sunucu yanıtlarında ASP.NET ve IIS izleri, kaynakta ise hazır gelen duyuru başlıkları görülerek sunucuda üretilen (SSR) sayfalar gözlemlenmiştir."
-  },
+  "id": 25,
+  "terim": "ASP.NET Core",
+  "ingilizce": "ASP.NET Core",
+  "hafta": 11,
+  "tanim": "C# diliyle yazılan, Microsoft'un geliştirdiği, açık kaynaklı ve Windows, Linux ile macOS'ta çalışan kapsamlı bir backend framework'üdür.",
+  "ornek": "bozok.edu.tr'yi incelerken sunucu yanıtlarında ASP.NET ve IIS izleri gördüm. Duyuru başlıkları sayfa kaynağında hazır geldiği için sayfaların sunucuda üretildiğini (SSR) düşünüyorum. Bu izler tek başına sitenin ASP.NET Core kullandığını göstermez."
+},
   {
   "id": 26,
   "terim": "Veritabanı",
@@ -212,15 +213,15 @@
   "terim": "SQL",
   "ingilizce": "Structured Query Language",
   "hafta": 12,
-  "tanim": "Veritabanında bilgi eklemek, silmek ve aramak için kullanılan dildir.",
-  "ornek": "Bir sitedeki kullanıcıları listelemek."
+  "tanim": "Veritabanında veri eklemek, okumak, güncellemek ve silmek için kullanılan dildir.",
+  "ornek": "SELECT sorgusuyla bir sitedeki kullanıcıları listelemek."
 },
 {
   "id": 28,
   "terim": "Birincil Anahtar",
   "ingilizce": "Primary Key",
   "hafta": 12,
-  "tanim": "Tablodaki her satırı diğerlerinden ayıran özel bir alandır.",
+  "tanim": "Tablodaki her satırı diğerlerinden ayıran özel bir alan ya da alanlardır.",
   "ornek": "Her öğrenciye farklı bir numara verilmesi."
 },
 {
@@ -228,8 +229,8 @@
   "terim": "ORM",
   "ingilizce": "Object-Relational Mapping",
   "hafta": 12,
-  "tanim": "Veritabanındaki işlemleri kod yazarak daha kolay yapmamızı sağlayan yapıdır.",
-  "ornek": "Bir kullanıcının bilgilerini kod üzerinden güncellemek."
+  "tanim": "Veritabanındaki tabloları koddaki nesnelerle eşleştiren yapıdır. Böylece birçok işlemi SQL yazmadan, kod üzerinden yapabiliriz.",
+  "ornek": "Bir öğrencinin adını kodda değiştirip kaydedince ORM gerekli UPDATE sorgusunu kendisi oluşturur."
 },
   
   {
